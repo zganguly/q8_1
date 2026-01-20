@@ -1,5 +1,5 @@
-import { Permission, User, Team } from '../../types'
-import { PermissionCard } from './PermissionCard'
+import { Permission, User, Team } from '@types'
+import { PermissionCard } from '@components/Permissions/PermissionCard'
 
 interface PermissionListProps {
   permissions: Permission[]

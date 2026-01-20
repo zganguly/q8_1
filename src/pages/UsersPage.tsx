@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useDashboard } from '../context/DashboardContext'
-import { UserList } from '../components/Users/UserList'
-import { UserForm } from '../components/Users/UserForm'
+import { useDashboard } from '@context/DashboardContext'
+import { UserList } from '@components/Users/UserList'
+import { UserForm } from '@components/Users/UserForm'
 
 export function UsersPage() {
   const navigate = useNavigate()
@@ -70,6 +70,7 @@ export function UsersPage() {
 
       <UserList
         users={state.users}
+        teams={state.teams}
         onUserClick={handleUserClick}
         onDeleteUser={handleDelete}
       />

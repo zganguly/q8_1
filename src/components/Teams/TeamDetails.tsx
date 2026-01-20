@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom'
 import { useState } from 'react'
-import { useDashboard } from '../../context/DashboardContext'
-import { TeamForm } from './TeamForm'
+import { useDashboard } from '@context/DashboardContext'
+import { TeamForm } from '@components/Teams/TeamForm'
 
 export function TeamDetails() {
   const { id } = useParams<{ id: string }>()

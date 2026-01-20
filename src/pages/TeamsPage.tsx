@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useDashboard } from '../context/DashboardContext'
-import { TeamList } from '../components/Teams/TeamList'
-import { TeamForm } from '../components/Teams/TeamForm'
+import { useDashboard } from '@context/DashboardContext'
+import { TeamList } from '@components/Teams/TeamList'
+import { TeamForm } from '@components/Teams/TeamForm'
 
 export function TeamsPage() {
   const navigate = useNavigate()

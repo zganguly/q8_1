@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
-import { useDashboard } from '../context/DashboardContext'
-import { PermissionList } from '../components/Permissions/PermissionList'
+import { useDashboard } from '@context/DashboardContext'
+import { PermissionList } from '@components/Permissions/PermissionList'
 
 export function PermissionsPage() {
   const { state, actions } = useDashboard()

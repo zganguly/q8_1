@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom'
 import { useState } from 'react'
-import { useDashboard } from '../../context/DashboardContext'
-import { UserForm } from './UserForm'
+import { useDashboard } from '@context/DashboardContext'
+import { UserForm } from '@components/Users/UserForm'
 
 export function UserDetails() {
   const { id } = useParams<{ id: string }>()

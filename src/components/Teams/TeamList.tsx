@@ -1,5 +1,5 @@
-import { Team } from '../../types'
-import { TeamCard } from './TeamCard'
+import { Team } from '@types'
+import { TeamCard } from '@components/Teams/TeamCard'
 
 interface TeamListProps {
   teams: Team[]

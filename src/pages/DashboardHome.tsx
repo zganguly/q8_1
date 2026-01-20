@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { useDashboard } from '../context/DashboardContext'
+import { useDashboard } from '@context/DashboardContext'
 
 export function DashboardHome() {
   const { state, actions } = useDashboard()

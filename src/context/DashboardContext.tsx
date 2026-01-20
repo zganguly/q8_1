@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, ReactNode } from 'react'
-import { User, Team, Permission, DashboardState } from '../types'
+import { User, Team, Permission, DashboardState } from '@types'
 
 interface DashboardContextType {
   state: DashboardState

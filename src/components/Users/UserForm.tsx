@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { User, Team } from '../../types'
+import { User, Team } from '@types'
 
 interface UserFormProps {
   initialData?: Partial<User>

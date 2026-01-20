@@ -147,6 +147,38 @@
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
 }
 
+.filter-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.filter-section label {
+  font-weight: 500;
+  color: #213547;
+  white-space: nowrap;
+}
+
+.filter-dropdown {
+  min-width: 200px;
+  padding: 0.5em;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1em;
+  background-color: white;
+  cursor: pointer;
+}
+
+.filter-dropdown:focus {
+  outline: 2px solid #646cff;
+  border-color: #646cff;
+}
+
 .user-grid, .team-grid, .permission-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
